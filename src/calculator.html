@@ -1,53 +1,49 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <title>Calculator</title>
+        <script src="calculator.js" defer></script>
+        <link rel="stylesheet" href="calculator.css">
+        <link rel="icon" type="image/png" href="/assets/images/icn.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
 
-<head>
-    <title>Calculator</title>
-    <script src="calculator.js" defer></script>
-    <link rel="stylesheet" href="calculator.css">
-    <link rel="icon" type="image/png" href="/assets/images/icn.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-
-<body class="center">
+    <body class="center">
         <main class="center">
             <div id="center-board">
                 <div id="screen">
                     <input placeholder="0" type="text" id="input" autocomplete="off" autofocus>
+
                     <p id="output"></p>
                 </div>
 
                 <div id="keypad">
-                    <button type="button" class="delete" data-val="clear">C</button>
-                    <button type="button" class="delete" data-val="backspace" id="backspace"></button>
-                    <button type="button" data-val="²">X²</button>
-                    <button type="button" data-val="/" id="devide" class="arithm">/</button>
+                    <div><button type="button" class="delete" data-val="clear">C</button></div>
+                    <div><button type="button" class="delete" data-val="backspace" id="backspace"></button></div>
+                    <div><button type="button" data-val="²">X²</button></div>
+                    <div><button type="button" data-val="/" id="devide" class="arithm">/</button></div>
 
-                    <button type="button" data-val="7">7</button>
-                    <button type="button" data-val="8">8</button>
-                    <button type="button" data-val="9">9</button>
-                    <button type="button" data-val="*" id="multiply" class="arithm">X</button>
+                    <div><button type="button" data-val="7">7</button></div>
+                    <div><button type="button" data-val="8">8</button></div>
+                    <div><button type="button" data-val="9">9</button></div>
+                    <div><button type="button" data-val="*" id="multiply" class="arithm">X</button></div>
 
-                    <button type="button" data-val="4">4</button>
-                    <button type="button" data-val="5">5</button>
-                    <button type="button" data-val="6">6</button>
-                    <button type="button" data-val="-" id="minus" class="arithm">-</button>
+                    <div><button type="button" data-val="4">4</button></div>
+                    <div><button type="button" data-val="5">5</button></div>
+                    <div><button type="button" data-val="6">6</button></div>
+                    <div><button type="button" data-val="-" id="minus" class="arithm">-</button></div>
 
-                    <button type="button" data-val="1">1</button>
-                    <button type="button" data-val="2">2</button>
-                    <button type="button" data-val="3">3</button>
-                    <button type="button" data-val="+" id="plus" class="arithm">+</button>
+                    <div><button type="button" data-val="1">1</button></div>
+                    <div><button type="button" data-val="2">2</button></div>
+                    <div><button type="button" data-val="3">3</button></div>
+                    <div><button type="button" data-val="+" id="plus" class="arithm">+</button></div>
 
-                    <button type="button" data-val="lol">🤣</button>
-                    <button type="button" data-val="0">0</button>
-                    <button type="button" data-val=".">.</button>
-                    <button type="button" data-val="=" id="equals">=</button>
+                    <div><button type="button" data-val="lol">🤣</button></div>
+                    <div><button type="button" data-val="0">0</button></div>
+                    <div><button type="button" data-val=".">.</button></div>
+                    <div><button type="button" data-val="=" id="equals">=</button></div>
                 </div>
-
-
             </div>
         </main>
-</body>
-
-
+    </body>
 </html>
